@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wizja24 — Systemy Bezpieczeństwa</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <header class="topbar" id="topbar">
+    <div class="container">
+      <div class="nav" role="navigation" aria-label="Główna nawigacja">
+        <a class="brand" href="#home" aria-label="Wizja24 — strona główna">
+          <span class="logoMark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.5l8 3.5v6.7c0 5.3-3.4 9.4-8 10.8-4.6-1.4-8-5.5-8-10.8V6l8-3.5z"
+                    stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brandName">WIZJA<span class="accent">24</span></span>
+        </a>
+
+        <nav class="navLinks" aria-label="Sekcje">
+          <a href="#onas" data-link>O nas</a>
+          <a href="#uslugi" data-link>Usługi</a>
+          <a href="#realizacje" data-link>Realizacje</a>
+          <a href="#kontakt" data-link>Kontakt</a>
+        </nav>
+
+        <button class="ctaBtn dark js-open-modal" type="button">Darmowa wycena</button>
+
+        <button class="menuBtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="menuText">Menu</span>
+        </button>
+      </div>
+
+      <div class="menuDrawer" id="menuDrawer" hidden>
+        <a href="#onas" data-drawer-link>O nas</a>
+        <a href="#uslugi" data-drawer-link>Usługi</a>
+        <a href="#realizacje" data-drawer-link>Realizacje</a>
+        <a href="#kontakt" data-drawer-link>Kontakt</a>
+        <button class="drawerCta js-open-modal" type="button">Darmowa wycena</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="hero">
+    <div class="container">
+      <div class="heroInner">
+        <div>
+          <div class="kicker reveal in">
+            <span class="line" aria-hidden="true"></span>
+            <span>Profesjonalne systemy bezpieczeństwa</span>
+          </div>
+
+          <h1 class="heroTitle reveal in delay1">
+            BEZPIECZEŃSTWO<br>
+            TWOJEJ <span class="accent">INWESTYCJI</span>
+          </h1>
+
+          <p class="heroText reveal in delay2">
+            Kompleksowy montaż monitoringu, systemów alarmowych i kontroli dostępu
+            dla firm oraz klientów indywidualnych. Zabezpiecz to, co dla Ciebie najważniejsze.
+          </p>
+
+          <div class="heroActions reveal in delay3">
+            <a class="btn primary" href="#uslugi">Zobacz ofertę</a>
+            <button class="btn js-open-modal" type="button">Skontaktuj się</button>
+          </div>
+        </div>
+
+        <div class="lensWrap">
+          <div class="lens" id="lens" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ABOUT -->
+  <section id="onas">
+    <div class="container">
+      <div class="sectionHead reveal">
+        <div class="eyebrow">O nas</div>
+        <h2 class="sectionTitle">Spokój i kontrola</h2>
+      </div>
+
+      <div class="split">
+        <div class="photo reveal">
+          <div class="photoBadge">
+            <span class="dot" aria-hidden="true"></span>
+            <span>24/7 Monitoring i wsparcie</span>
+          </div>
+        </div>
+
+        <div class="quality reveal delay1">
+          <h3>Bezpieczeństwo, które działa</h3>
+          <p>
+            Projektujemy i wdrażamy systemy ochrony dopasowane do potrzeb: od kamer IP,
+            przez alarmy SSWiN, po kontrolę dostępu. Stawiamy na estetykę montażu,
+            niezawodność i prostą obsługę.
+          </p>
+          <ul class="bullets">
+            <li><span class="bDot" aria-hidden="true"></span>Dobór sprzętu pod obiekt i budżet</li>
+            <li><span class="bDot" aria-hidden="true"></span>Konfiguracja i szkolenie użytkownika</li>
+            <li><span class="bDot" aria-hidden="true"></span>Zdalny dostęp i powiadomienia</li>
+            <li><span class="bDot" aria-hidden="true"></span>Serwis i przeglądy okresowe</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section id="uslugi" class="sectionWhite">
+    <div class="container">
+      <div class="sectionHead reveal">
+        <div class="eyebrow">Nasza oferta</div>
+        <h2 class="sectionTitle">Kompleksowe zabezpieczenia</h2>
+      </div>
+
+      <div class="cards" id="offerCards">
+        <a class="card cardLink reveal" href="./uslugi/monitoring.html">
+          <div class="iconBox" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M7.5 7.5l1.4-2.1c.3-.6.7-.9 1.4-.9h3.4c.7 0 1.1.3 1.4.9l1.4 2.1"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M6.5 8.5h11c1.7 0 2.5.8 2.5 2.5v6c0 1.7-.8 2.5-2.5 2.5h-11C4.8 21.5 4 20.7 4 19v-6c0-1.7.8-2.5 2.5-2.5z"
+                    stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M12 18a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"
+                    stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Monitoring wizyjny</h3>
+          <p>
+            Nowoczesne kamery IP, systemy analogowe HD oraz monitoring bezprzewodowy.
+            Pełna widoczność 24/7 w każdych warunkach.
+          </p>
+        </a>
+
+        <a class="card cardLink reveal" href="./uslugi/alarmy.html">
+          <div class="iconBox" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.5l8 3.5v6.7c0 5.3-3.4 9.4-8 10.8-4.6-1.4-8-5.5-8-10.8V6l8-3.5z"
+                    stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Systemy alarmowe</h3>
+          <p>
+            Zaawansowane systemy SSWiN zintegrowane z aplikacjami mobilnymi.
+            Natychmiastowe powiadomienia o zagrożeniu.
+          </p>
+        </a>
+
+        <a class="card cardLink reveal" href="./uslugi/serwis.html">
+          <div class="iconBox" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M4 12h3l2-6 4 12 2-6h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Serwis i konserwacja</h3>
+          <p>
+            Regularne przeglądy techniczne, naprawy gwarancyjne i pogwarancyjne.
+            Gwarantujemy niezawodność Twojego systemu.
+          </p>
+        </a>
+
+        <a class="card cardLink reveal" href="./uslugi/zdalny-podglad.html">
+          <div class="iconBox" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <rect x="7" y="2.8" width="10" height="18.4" rx="0" stroke="currentColor" stroke-width="2"/>
+              <path d="M10.2 18.2h3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Zdalny podgląd</h3>
+          <p>
+            Dostęp do kamer z każdego miejsca na świecie poprzez dedykowaną aplikację
+            na smartfona i tablet.
+          </p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REALIZACJE -->
+  <section id="realizacje" class="sectionSoft">
+    <div class="container">
+      <div class="sectionHead reveal">
+        <div class="eyebrow">Realizacje</div>
+        <h2 class="sectionTitle">Przykładowe wdrożenia</h2>
+      </div>
+
+      <div class="cards cards3">
+        <a class="card cardLink reveal cardSmall" href="./realizacje/dom.html">
+          <div class="iconBox" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M4 20V9l8-5 8 5v11" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M9 20v-6h6v6" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Dom jednorodzinny</h3>
+          <p>Monitoring IP + wideodomofon + zdalny dostęp.</p>
+        </a>
+
+        <a class="card cardLink reveal delay1 cardSmall" href="./realizacje/dom.html">
+          <div class="iconBox" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14" stroke="currentColor" stroke-width="2"/>
+              <path d="M7 8h3M7 12h3M7 16h3M14 8h3M14 12h3M14 16h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Biuro / firma</h3>
+          <p>Kontrola dostępu + alarm + monitoring stref.</p>
+        </a>
+
+        <a class="card cardLink reveal delay2 cardSmall" href="./realizacje/dom.html">
+          <div class="iconBox" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M4 18V8l8-3 8 3v10" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M7 18v-6h10v6" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Magazyn</h3>
+          <p>Kamery z IR + zapis 24/7 + powiadomienia o ruchu.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="kontakt" class="contactBand">
+    <div class="container">
+      <div class="sectionHead reveal">
+        <div class="eyebrow">Skontaktuj się z nami</div>
+        <h2 class="sectionTitle">Darmowa wycena i konsultacja</h2>
+      </div>
+
+      <div class="contactCompact">
+        <div class="contactPanel reveal">
+          <h3 class="panelTitle">Kontakt</h3>
+
+          <div class="contactInfoGrid">
+            <div class="infoRow">
+              <div class="infoIcon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21s7-5 7-11a7 7 0 1 0-14 0c0 6 7 11 7 11z" stroke="currentColor" stroke-width="2"/>
+                  <path d="M12 10.5a2.2 2.2 0 1 0 0-4.4 2.2 2.2 0 0 0 0 4.4z" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </div>
+              <div>
+                <div class="infoTitle">WIZJA24</div>
+                <div class="infoText">
+                  (uzupełnij adres firmy)<br>
+                  NIP: (xxx) • REGON: (xxx)
+                </div>
+              </div>
+            </div>
+
+            <div class="infoRow">
+              <div class="infoIcon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M6.7 3.7l3 2.2c.4.3.5.9.3 1.3l-1.2 2.2c-.2.4-.1.9.2 1.2l4.7 4.7c.3.3.8.4 1.2.2l2.2-1.2c.5-.2 1 0 1.3.3l2.2 3c.3.4.2 1-.2 1.3-1.4 1.1-3.3 1.8-5.2 1.3-3.3-.9-6.7-4-9.4-6.7S3.6 7 4.5 3.7c.5-1.9 2.2-3.8 3.4-4.1.4-.1.8 0 1.1.1z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="infoTitle">BIURO</div>
+                <div class="infoText">
+                  tel: <a class="infoLink js-phone-link" href="tel:+48500000000" data-phone="+48500000000">+48 500 000 000</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="infoRow">
+              <div class="infoIcon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 6h16v12H4V6z" stroke="currentColor" stroke-width="2"/>
+                  <path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="infoTitle">EMAIL</div>
+                <div class="infoText">
+                  <a class="infoLink" href="mailto:biuro@wizja24.pl">biuro@wizja24.pl</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="ctaBtn dark js-open-modal" type="button">Darmowa wycena</button>
+        </div>
+
+        <div class="callbackPanel reveal delay1">
+          <div class="callbackTop">
+            <div class="callbackIcon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <rect x="7" y="2.8" width="10" height="18.4" rx="0" stroke="currentColor" stroke-width="2"/>
+                <path d="M10.2 18.2h3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+
+            <div class="callbackHead">
+              <div class="callbackTitle">Skontaktujemy się z Tobą</div>
+              <div class="callbackLine"></div>
+            </div>
+          </div>
+
+          <p class="callbackDesc">
+            Podaj numer telefonu — oddzwonimy i dopasujemy ofertę.
+          </p>
+
+          <form id="callbackForm" class="callbackForm" novalidate>
+            <input id="callbackPhone" name="phone" class="callbackInput" placeholder="Podaj numer telefonu" autocomplete="tel" />
+            <button class="callbackBtn" type="submit">Wyślij</button>
+          </form>
+
+          <div class="callbackNote">(Demo) Pokażemy potwierdzenie po wysłaniu.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footerGrid">
+        <div class="footerBrand">
+          <a class="brand" href="#home">
+            <span class="logoMark footerLogo" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2.5l8 3.5v6.7c0 5.3-3.4 9.4-8 10.8-4.6-1.4-8-5.5-8-10.8V6l8-3.5z"
+                      stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="brandName">WIZJA<span class="accent">24</span></span>
+          </a>
+          <p>
+            Lider w branży systemów zabezpieczeń. Zapewniamy spokój i bezpieczeństwo
+            dla Ciebie, Twojej rodziny i Twojego biznesu.
+          </p>
+        </div>
+
+        <div class="footerCol">
+          <h4>Oferta</h4>
+          <a href="#uslugi">Monitoring IP</a>
+          <a href="#uslugi">Systemy SSWiN</a>
+          <a href="#uslugi">Kontrola Dostępu</a>
+          <a href="#uslugi">Domofony i Wideodomofony</a>
+        </div>
+
+        <div class="footerCol">
+          <h4>Firma</h4>
+          <a href="#onas">O nas</a>
+          <a href="#realizacje">Realizacje</a>
+          <a href="#kontakt">Kontakt</a>
+          <a href="#home" id="privacy">Polityka Prywatności</a>
+        </div>
+      </div>
+
+      <div class="footLine">
+        <span>© <span id="year"></span> Wizja24 — demo layout</span>
+        <span>UI / animacje: CSS + JS (3 pliki)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: jak sekcja kontakt (spójny split) -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Darmowa wycena i konsultacja">
+    <div class="backdrop" id="backdrop"></div>
+
+    <div class="modalPanel" role="document">
+      <button class="modalClose" id="closeModal" type="button" aria-label="Zamknij">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="modalInner">
+        <div class="modalContact">
+          <div class="panelTitle">Kontakt</div>
+
+          <div class="contactInfoGrid">
+            <div class="infoRow">
+              <div class="infoIcon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21s7-5 7-11a7 7 0 1 0-14 0c0 6 7 11 7 11z" stroke="currentColor" stroke-width="2"/>
+                  <path d="M12 10.5a2.2 2.2 0 1 0 0-4.4 2.2 2.2 0 0 0 0 4.4z" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </div>
+              <div>
+                <div class="infoTitle">WIZJA24</div>
+                <div class="infoText">
+                  (uzupełnij adres firmy)<br>
+                  NIP: (xxx) • REGON: (xxx)
+                </div>
+              </div>
+            </div>
+
+            <div class="infoRow">
+              <div class="infoIcon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M6.7 3.7l3 2.2c.4.3.5.9.3 1.3l-1.2 2.2c-.2.4-.1.9.2 1.2l4.7 4.7c.3.3.8.4 1.2.2l2.2-1.2c.5-.2 1 0 1.3.3l2.2 3c.3.4.2 1-.2 1.3-1.4 1.1-3.3 1.8-5.2 1.3-3.3-.9-6.7-4-9.4-6.7S3.6 7 4.5 3.7c.5-1.9 2.2-3.8 3.4-4.1.4-.1.8 0 1.1.1z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="infoTitle">BIURO</div>
+                <div class="infoText">
+                  tel: <a class="infoLink js-phone-link" href="tel:+48500000000" data-phone="+48500000000">+48 500 000 000</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="infoRow">
+              <div class="infoIcon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 6h16v12H4V6z" stroke="currentColor" stroke-width="2"/>
+                  <path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="infoTitle">EMAIL</div>
+                <div class="infoText">
+                  <a class="infoLink" href="mailto:biuro@wizja24.pl">biuro@wizja24.pl</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="modalHint">
+            Kliknij numer — na telefonie otworzy się aplikacja połączeń.
+          </div>
+        </div>
+
+        <div class="modalForms">
+          <div class="callbackPanel">
+            <div class="callbackTop">
+              <div class="callbackIcon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect x="7" y="2.8" width="10" height="18.4" rx="0" stroke="currentColor" stroke-width="2"/>
+                  <path d="M10.2 18.2h3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <div class="callbackHead">
+                <div class="callbackTitle">Skontaktujemy się z Tobą</div>
+                <div class="callbackLine"></div>
+              </div>
+            </div>
+
+            <p class="callbackDesc">Zostaw numer telefonu — oddzwonimy.</p>
+
+            <form id="callbackFormModal" class="callbackForm" novalidate>
+              <input id="callbackPhoneModal" name="phone" class="callbackInput" placeholder="Podaj numer telefonu" autocomplete="tel" />
+              <button class="callbackBtn" type="submit">Wyślij</button>
+            </form>
+
+            <div class="callbackNote">(Demo) Potwierdzenie pojawi się na dole.</div>
+          </div>
+
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">OK ✅</div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
