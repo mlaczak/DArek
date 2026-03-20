@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Monitoring wizyjny — Wizja24</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- ważne: wracamy o poziom wyżej -->
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <!-- Prosty header jak na stronie głównej -->
+  <header class="topbar scrolled" id="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="../index.html#home" aria-label="Wizja24 — strona główna">
+          <span class="logoMark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.5l8 3.5v6.7c0 5.3-3.4 9.4-8 10.8-4.6-1.4-8-5.5-8-10.8V6l8-3.5z"
+                    stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brandName" style="color:#0c1220">WIZJA<span class="accent">24</span></span>
+        </a>
+
+        <nav class="navLinks" aria-label="Sekcje" style="display:flex">
+          <a href="../index.html#uslugi" style="color:#111827">Usługi</a>
+          <a href="../index.html#kontakt" style="color:#111827">Kontakt</a>
+        </nav>
+
+        <a class="ctaBtn dark" href="../index.html#kontakt">Darmowa wycena</a>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top:90px">
+    <section class="sectionWhite">
+      <div class="container">
+        <div class="sectionHead reveal in">
+          <div class="eyebrow">Usługa</div>
+          <h1 class="sectionTitle">Monitoring wizyjny</h1>
+        </div>
+
+        <div class="split" style="margin-top:20px">
+          <div class="photo reveal in" style="height:320px">
+            <div class="photoBadge">
+              <span class="dot" aria-hidden="true"></span>
+              <span>Podgląd 24/7 • Zdalny dostęp</span>
+            </div>
+          </div>
+
+          <div class="quality reveal in delay1">
+            <h3>Co dostajesz?</h3>
+            <p>
+              Dobieramy kamery i rejestrator pod obiekt oraz wymagania. Konfigurujemy zapis,
+              powiadomienia o ruchu i zdalny dostęp z telefonu. Montaż wykonujemy estetycznie
+              i zgodnie z dobrymi praktykami.
+            </p>
+
+            <ul class="bullets">
+              <li><span class="bDot" aria-hidden="true"></span>Kamery IP / HD + zapis 24/7</li>
+              <li><span class="bDot" aria-hidden="true"></span>Powiadomienia o zdarzeniach</li>
+              <li><span class="bDot" aria-hidden="true"></span>Aplikacja mobilna (podgląd zdalny)</li>
+              <li><span class="bDot" aria-hidden="true"></span>Szkolenie i wsparcie techniczne</li>
+            </ul>
+
+            <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:18px">
+              <a class="btn primary" href="../index.html#kontakt">Darmowa wycena</a>
+              <a class="btn" href="../index.html#uslugi">Wróć do usług</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../app.js" defer></script>
+</body>
+</html>
